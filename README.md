@@ -25,17 +25,19 @@ I enjoy **front-end development**, **creating games**, and building **commercial
 
 ## Featured projects
 
-### [Calculadora do Motorista](https://github.com/tassonogueira/Calculadora-do-Motorista-)
+### Commercial websites
 
-A custom tool to set earning goals and manage and optimize time and rides in mobility apps. Built with TypeScript.
+- **[Blacktie](https://blacktie-1di.pages.dev)** — live imported-perfume store with a catalog of hundreds of fragrances, search and filters, cart, Pix checkout with QR code, shipping by postal code, promotions and search-optimized product pages.
+- **Comercial Veloso** — complete example website for a packaging and spices store: catalog with variations and price by weight, cart, Pix checkout, delivery, coupons and a store dashboard. Demo shown on request to protect store data.
+- **Pelos e Penas** — complete pet-shop example website: bath and grooming booking, monthly club, pet profile, store with product pages, cart, Pix checkout and a store-only dashboard. Demo shown on request.
+- **AchouFoto** — platform for photographers to sell event photos, with galleries by event, find-your-photo search, favorites, different qualities and prices, and checkout that unlocks downloads. Demo shown on request.
 
-### [Santo Café](https://github.com/tassonogueira/LandingPage_SantoCafe)
+### Games and tools
 
-A landing page project for Santo Café, built with JavaScript as part of my front-end practice.
-
-### [E-comerce / Blacktie](https://github.com/tassonogueira/E-comerce)
-
-Online store project work built with TypeScript.
+- **[Audaz 3D](https://audaz-3d.pages.dev/)** — navigable 3D open-world game in progress (v15), with 29 missions, first-person view and installable PWA.
+- **[AudioFlix](https://github.com/tassonogueira/AudioFlix)** — audio search and playback in the browser.
+- **[Calculadora do Motorista](https://github.com/tassonogueira/Calculadora-do-Motorista-)** — custom tool to set earning goals and manage time and rides in mobility apps. Built with TypeScript.
+- **[Santo Café](https://github.com/tassonogueira/LandingPage_SantoCafe)** — commercial landing page built with JavaScript.
 
 More projects — including games and other tools — are in my [portfolio](https://tassonogueira.github.io/portfolio/).
 
